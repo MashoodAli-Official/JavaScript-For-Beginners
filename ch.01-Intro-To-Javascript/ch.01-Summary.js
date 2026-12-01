@@ -47,4 +47,14 @@ console.log(2**3); // 8
 
 // 0️⃣5️⃣ - String concatenation in JAVASCRIPT
 // String concatenation is use to join two or more string in Javascript.
-console.log('Mango')
+console.log('I love to learn' + ' Javascript'); // I love to learn Javascript
+
+
+// 0️⃣6️⃣ - Methods in JAVASCRIPT
+// A function that  belongs to an object is called a method. Methods are used to perform actions on objects. In JAVASCRIPT, methods are defined as properties of an object that hold a function as their value.
+const car = {
+  start: function () {
+    console.log("Car started");
+  }
+};
+car.start();
