@@ -58,3 +58,12 @@ const car = {
   }
 };
 car.start();
+
+// 0️⃣7️⃣ - Built-in methods in JAVASCRIPT
+// Built-in methods are the methods that are already defined in JAVASCRIPT. These methods are used to perform actions on objects. In JAVASCRIPT, built-in methods are defined as properties of an object that hold a function as their value.
+const str = "Hello World";
+console.log(str.toUpperCase()); // HELLO WORLD
+console.log(str.toLowerCase()); // hello world
+console.log(str.length); // 11
+console.log(str.indexOf("World")); // 6
+console.log(str.slice(0, 5)); // Hello 
