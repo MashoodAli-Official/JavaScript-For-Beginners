@@ -43,3 +43,51 @@ console.log(d); // 5
 let e = 10; // modulus (%)
 e %= 3;
 console.log(e); // 1
+
+// 0️⃣5️⃣ - Assignment Operators in JAVASCRIPT
+// In JavaScript, the assignment operator are use to assign the values to variables and modify the existing values of variables.
+let f = 10;
+f += 1; // same as f =  f + 1 -> 11
+console.log(f); // 11
+
+f -= 1; // same as f = f - 1 -> 10
+console.log(f); // 10
+
+ f **= 2; // same as f = f ** 2 -> 100
+console.log(f); // 100
+
+f /= 2; // same as f = f / 2 -> 50
+console.log(f); // 50
+
+f %= 3; // same as f = f % 3 -> 2
+console.log(f); // 2
+
+// 0️⃣6️⃣ - Concatenation in JAVASCRIPT;
+const firstName = 'Mashood';
+const lastName = 'Ali';
+const fullName = firstName + ' ' + lastName; // Concatenation
+console.log(fullName); // Mashood Ali
+
+// 0️⃣7️⃣ - String interpolation in JAVASCRIPT 
+// String interpolation is a feature to embed expression directly into string lietrals.
+console.log(`Hello, my name is ${fullName}`); // Hello, my name is Mashood Ali
+
+// 0️⃣8️⃣ - Type of operator in JAVASCRIPT
+console.log(typeof fullName); // string
+console.log(typeof f); // number
+console.log(typeof true); // boolean
+console.log(typeof undefined); // undefined
+console.log(typeof null); // object
+console.log(typeof {}); // object
+console.log(typeof []); // object
+
+// 0️⃣9️⃣ - String properties in JAVASCRIPT
+// length is property not the method, the rest are methods.
+// operator: no dots or brackets.
+// method: dots with and brackets.
+// property: dots without brackets.
+const actorName = 'Harry Potter';
+console.log(actorName.length); // 12
+console.log(actorName.charAt(0)); // H
+console.log(actorName.indexOf('P')); // 6
+console.log(actorName.toUpperCase()); // HARRY POTTER
