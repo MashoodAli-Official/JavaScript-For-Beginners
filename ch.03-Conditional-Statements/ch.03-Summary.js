@@ -20,3 +20,12 @@ if(c === d){
 }else{
     console.log("c is not equal to d");
 }
+
+
+// 0️⃣4️⃣ Logical operators in JS
+let e = 10;
+if(e > 5 && e < 15){
+    console.log("e is greater than 5 and less than 15");
+}else{
+    console.log("e is not in the range of 5 to 15");
+}
