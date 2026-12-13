@@ -13,6 +13,15 @@ if(b > 5){
 };
 
 // 0️⃣3️⃣ Comparison Statement in JS
+// There are multiple comparison operators in JS.
+// less than <
+// Greate than >
+// less than or equal to <=
+// Greater than or equal to >=
+// Equal to ==
+// Not equal to !=
+// Strictly equal to ===
+// Strictly not equal to !==
 let c = 10;
 let d = 20;
 if(c === d){
@@ -21,11 +30,20 @@ if(c === d){
     console.log("c is not equal to d");
 }
 
-
 // 0️⃣4️⃣ Logical operators in JS
-let e = 10;
-if(e > 5 && e < 15){
-    console.log("e is greater than 5 and less than 15");
-}else{
-    console.log("e is not in the range of 5 to 15");
+// Logical operators are used to combine multiple conditions in JS.
+// There are three logical operators in JS.
+// && operator (AND) : both conditions must be true.
+// || operator (OR) : At least one condition must be true.
+// ! operator (NOT) : Flips the boolean value, TRUE or FALSE.
+let studentName = "Harry";
+let age = 18;
+if (studentName === "Harry" && age >= 18) {
+  console.log("Welcome");  // both true
+}
+if (age < 13 || age > 60) {
+  console.log("Discount");  // at least one true
+}
+if (!(age < 18)) {
+  console.log("Adult");     // NOT flips the result
 }
