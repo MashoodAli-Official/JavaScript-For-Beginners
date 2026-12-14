@@ -47,3 +47,25 @@ if (age < 13 || age > 60) {
 if (!(age < 18)) {
   console.log("Adult");     // NOT flips the result
 }
+
+// 0️⃣5️⃣ Truthy and Falsy Assignment operator
+// This is use to determind the statement is true or false.
+// If the statement is true then it will return the first value otherwise it will return the second value.
+// Check the values with ||
+let userName = '';
+let displayName = userName || 'Guest User';
+console.log(displayName); // Guest User
+
+// Check the values with !!
+console.log(!!"My name is Harry"); // true
+console.log(!!""); // false
+
+// Check with if (condition)
+if ("New user") console.log("Welcome"); // true
+// "hello" is a non-empty string, so it's truthy.
+// The if treats it as true.
+// The block runs and prints runs.
+if ("") console.log("Welcome"); // false
+// "" is an empty string, so it's falsy.
+// The if treats it as false.
+// The block does not run and nothing prints.
