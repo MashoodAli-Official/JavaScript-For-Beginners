@@ -43,7 +43,7 @@ if (studentName === "Harry" && age >= 18) {
 }
 if (age < 13 || age > 60) {
   console.log("Discount");  // at least one true
-}
+} 
 if (!(age < 18)) {
   console.log("Adult");     // NOT flips the result
 }
@@ -69,3 +69,9 @@ if ("") console.log("Welcome"); // false
 // "" is an empty string, so it's falsy.
 // The if treats it as false.
 // The block does not run and nothing prints.
+
+// 0️⃣6️⃣ Ternary Operator in JS
+// The ternary operator is a short form of the IF-ELSE statement. It is used to assign a value to a variable based on some condition.
+const isLoggedIn = true;
+const message = isLoggedIn ? "Welcome back!" : "Please log in.";
+console.log(message); // Output: Welcome back!
