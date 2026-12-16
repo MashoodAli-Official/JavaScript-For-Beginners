@@ -75,3 +75,30 @@ if ("") console.log("Welcome"); // false
 const isLoggedIn = true;
 const message = isLoggedIn ? "Welcome back!" : "Please log in.";
 console.log(message); // Output: Welcome back!
+
+// 0️⃣7️⃣ If Else IF Statement in JS
+let playerAge = 22;
+if (playerAge <= 17) {
+    console.log("Player can't play in the match.");
+} else if (playerAge >= 18 && playerAge <= 49) {
+    console.log("Player can play in the match.");
+} else {
+    console.log("Player is old for this match.");
+}
+
+// 0️⃣8️⃣ Switch Statement in JS
+// The switch statement is used to perform different actions based on different conditions. It is an alternative to using multiple if-else statements.
+let carBudget = 25000;
+switch (true) {
+    case (carBudget < 20000):
+        console.log("You can buy a used car.");
+        break;
+    case (carBudget >= 20000 && carBudget <= 40000):
+        console.log("You can buy a new car.");
+        break;
+    case (carBudget > 40000):
+        console.log("You can buy a luxury car.");
+        break;
+    default:
+        console.log("Invalid budget.");
+}
