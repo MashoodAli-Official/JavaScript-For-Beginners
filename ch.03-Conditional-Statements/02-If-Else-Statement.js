@@ -2,7 +2,7 @@
 
 //First Example
 let x = 1;
-if (x == 2){
+if (x === 2){
     console.log("x is 1");
 } else{
     console.log('x is not 1');
@@ -11,7 +11,7 @@ if (x == 2){
 
 // Second Example
 let y = false;
-if (y == true){
+if (y === true){
     console.log("y is True");
 }else{
     console.log('y is not False');
