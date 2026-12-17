@@ -76,6 +76,10 @@ const isLoggedIn = true;
 const message = isLoggedIn ? "Welcome back!" : "Please log in.";
 console.log(message); // Output: Welcome back!
 
+let myNo=-3;
+let newResult =  myNo > 0 ? "Positive" : myNo < 0 ? "Negative" : "Zero";
+console.log(newResult); // Output: Positive
+
 // 0️⃣7️⃣ If Else IF Statement in JS
 let playerAge = 22;
 if (playerAge <= 17) {
