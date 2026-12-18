@@ -16,3 +16,42 @@ const arrowFunction = () =>{
     console.log("This is function with arrow function");
 }
 arrowFunction(); // calling the function to see the output
+
+// 0️⃣2️⃣ Function Parameters and Arguments
+// Parameter: The Placeholder within the functions's definiton.
+// Argument: The value will pass to parameter while calling the function.
+
+//Function expression
+function newUser(message){ //message = parameter
+    console.log(message);
+}
+newUser("Welcome new user") // "Welcome new user" = argument
+
+// Arrrow function
+const theNewUser =(newMessage) =>{ // newMessage = parameter
+    console.log(newMessage);
+}
+theNewUser("Welcome new user") // "Welcome new user" = argument
+
+// 0️⃣3️⃣ Function default parameter
+// If no parameter is passed to the function, then the default parameter will be used and its called default parameter.
+function theNewActor (message="Welcome"){
+    console.log(message)
+}
+theNewActor();
+
+// Arrow function with default parameter.
+const actorName = (nameIs = "Harry") => {
+    console.log(nameIs)
+}
+actorName();
+
+// 0️⃣4️⃣ Return in function
+// Return is doing two jobs in a function
+// 1: Sends back the value where the function was called. 
+// 2: Stops the function right there, after the return code skipped. 
+function schoolMarks(Maths, Science){
+    return Maths+Science;
+}
+const totalMarks = schoolMarks(100,30);
+console.log("Total marks =", totalMarks);
