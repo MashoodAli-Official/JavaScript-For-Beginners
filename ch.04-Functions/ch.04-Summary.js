@@ -51,7 +51,7 @@ actorName();
 // 1: Sends back the value where the function was called. 
 // 2: Stops the function right there, after the return code skipped. 
 function schoolMarks(Maths, Science){
-    return Maths+Science;
+    return Maths+Science; // sends back the value to totalMarks.
 }
 const totalMarks = schoolMarks(100,30);
 console.log("Total marks =", totalMarks);
