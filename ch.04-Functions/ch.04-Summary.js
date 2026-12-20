@@ -87,7 +87,7 @@ const secNo = num2 => num2 +1;
 console.log(firstNo(2)+secNo(2));
 
 // 0️⃣9️⃣ Higher-order function
-// A function that takes another function as an argument and return 1.
+// A function that takes another function as an argument and returns a function as it's result.
 
 // A normal arrow function: doubles a number
 const singleNum = (num) => {
