@@ -9,3 +9,11 @@ console.log(fruits);
 const actorNames = ["Harry", "Ron", "Hermione"];
 console.log(actorNames[0]); //Harry
 console.log(actorNames[2]); //Hermione
+
+// 0️⃣3️⃣ Update array element
+// We can update any element in the array while using the index numnber.
+let newDevice = ["Macbook", "Hp Laptop", "Dell Laptop", 'Asus Laptop'];
+console.log(newDevice); // ['Macbook', 'Hp Laptop', 'Dell Laptop', 'Asus Laptop']
+newDevice[2] = "Lenovo";
+console.log(newDevice);
+
