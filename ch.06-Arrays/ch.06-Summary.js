@@ -17,3 +17,9 @@ console.log(newDevice); // ['Macbook', 'Hp Laptop', 'Dell Laptop', 'Asus Laptop'
 newDevice[2] = "Lenovo";
 console.log(newDevice);
 
+// 0️⃣4️⃣ Let Const in Array
+// In Javascript we can get the new value with let but not with Const because not allow to change the value. 
+const list = [1, 2];
+list.push(3);   // OK: changing the contents
+console.log(list);
+// list = [9];  // TypeError: can't reassign a const
