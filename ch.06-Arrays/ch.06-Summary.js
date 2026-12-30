@@ -165,3 +165,9 @@ console.log('with:', [1, 2, 3].with(0, 9)); // [9, 2, 3]
 
 // 37. toSpliced(): splice on a COPY
 console.log('toSpliced:', [1, 2, 3].toSpliced(1, 1)); // [1, 3]
+
+
+// 0️⃣6️⃣ Nested Array
+// Array inside the array.
+const grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];
+console.log(grid[1][2]); // 6
