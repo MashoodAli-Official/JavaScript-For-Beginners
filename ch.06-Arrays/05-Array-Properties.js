@@ -11,9 +11,9 @@
 const fruits = ['Apple', 'Orange', 'Banana', 'Mango'];
 console.log("Length property: ",fruits.length); // 4
 
-// .push() Property, used to add an element to the end of the array without changing the existing elements.
+// .push() method, used to add an element to the end of the array without changing the existing elements.
 const cars = ['BMW', 'Audi', 'Mercedes', 'Volvo'];
-console.log("Without push() method",cars.push('Toyota')); // 5
+console.log("push() returns new length:",cars.push('Toyota')); // 5
 console.log("With push() method",cars); // ['BMW', 'Audi', 'Mercedes', 'Volvo', 'Toyota']
 
 // .pop() method is used to remove the last element from the array.
@@ -27,9 +27,9 @@ cars2.shift();
 console.log("shift() method: ",cars2); // ['Audi', 'Mercedes', 'Volvo']
 
 // .unshift() method in javascript use to add an element to the beginning of the array.
-const cars4 = ['BMW', 'Audi', 'Mercedes', 'Volvo'];
-cars4.unshift('Toyota');
-console.log("unshift() method: ",cars4); // ['Toyota', 'BMW', 'Audi', 'Mercedes', 'Volvo']
+const cars3 = ['BMW', 'Audi', 'Mercedes', 'Volvo'];
+cars3.unshift('Toyota');
+console.log("unshift() method: ",cars3); // ['Toyota', 'BMW', 'Audi', 'Mercedes', 'Volvo']
 
 // .slice() method in javascript use to extract a section of the array and return a new array using the start and end index number.
 const cars5 = ['BMW', 'Audi', 'Mercedes', 'Volvo'];
