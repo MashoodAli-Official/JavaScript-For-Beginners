@@ -171,3 +171,6 @@ console.log('toSpliced:', [1, 2, 3].toSpliced(1, 1)); // [1, 3]
 // Array inside the array.
 const grid = [[1, 2, 3], [4, 5, 6], [7, 8, 9]];
 console.log(grid[1][2]); // 6
+
+const fruitCart = [['Apple','Orange','Grapes'], ['Banana','Apple','Orange']];
+console.log(fruitCart[1][0]); // 
